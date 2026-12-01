@@ -1,6 +1,6 @@
-Morphs FileRenamer v1.0 feature set:
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/37d490cf-1e9b-455d-9a98-dc3fe8608b0a" />
 
-Short Description (App Store / APK Listing)
+Morphs FileRenamer v1.0 feature set:
 
 Batch rename thousands of files and .zip archives directly on Android or
 desktop. Stack 11 rename rules (New Name, Counters, Dates, CleanUp, Spaces
