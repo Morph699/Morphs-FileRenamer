@@ -1,8 +1,7 @@
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/d2c233ed-ff80-4979-8987-8a34e0ae1d33" />
 
 ### **Morphs FileRenamer — Production Architectural Overview & Technical Specification**
-**Version Baseline:** v2.6  
-**Cryptographic Product Symbol:** `]` (ASCII 93)  
+**Version Baseline:** v2.6   
 **Target Environment:** Web / Mobile PWA / Android WebView Containers (AppCreator24, Web2Android, Hermit) / Desktop
 
 ---
@@ -81,8 +80,7 @@
 
 ---
 
-### **5. Cryptographic Licensing & Tier Entitlements**
-* **Key Engine Binding:** Uses the standard 12-character complement checksum geometry bound to Product Symbol `]` (ASCII 93).
+### **5. Cryptographic Licensing & Tier Entitlements*
 * **Tier Gating Architecture:**
   * **Core Free:** Up to **5 renames per batch**, access to `case` and `insert` rules, Light/Dark themes, Small/Medium fonts.
   * **Donation Supporter (`'D'`):** Up to **10 renames per batch**, unlocks `cleanup` and `serialize` rules, `.CSV` audit map exports, Supporter Bronze Crown, and Matrix Green theme.
